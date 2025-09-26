@@ -38,7 +38,7 @@ This project features a **springy animation**, **sun & moon icons**, and glowing
 ## 📂 Project Structure
 
 ```
-dark-mode-toggle/
+.
 │── index.html   # Demo file
 │── style.css    # Styles and animations
 │── preview.gif  # Preview animation
