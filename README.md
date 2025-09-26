@@ -34,10 +34,10 @@ This project features a **springy animation**, **sun & moon icons**, and glowing
 3. Integrate the `style.css` and HTML snippet into your project.
 
 ---
+```
 
 ## 📂 Project Structure
 
-```
 .
 │── index.html   # Demo file
 │── style.css    # Styles and animations
