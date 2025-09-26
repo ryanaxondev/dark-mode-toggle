@@ -43,7 +43,6 @@ This project features a **springy animation**, **sun & moon icons**, and glowing
 │── style.css    # Styles and animations
 │── preview.gif  # Preview animation
 │── README.md    # Documentation
-```
 
 ---
 
